@@ -10,7 +10,7 @@
   "CEJ": 4,
   "City Apartment": 0,
   "EDC": 0,
-  "Heimstaden": 0,
+  "Heimstaden": 1,
   "Kereby": 0
  },
  "genvurder_version": "2026-11-26",
@@ -384,6 +384,7 @@
   "https://www.edc.dk/leje/lejlighed/2450-koebenhavn-sv/dieselvej-34-st-tv/11810285/": "2026-11-10 14:41",
   "https://www.edc.dk/leje/lejlighed/2450-koebenhavn-sv/dieselvej-36-st-th/11810284/": "2026-11-10 14:41",
   "https://www.edc.dk/leje/lejlighed/2450-koebenhavn-sv/dieselvej-38-2-mf/11810353/": "2026-12-02 13:39",
+  "https://www.edc.dk/leje/lejlighed/2450-koebenhavn-sv/dieselvej-40-5-th/11810423/": "2026-12-18 09:22",
   "https://www.edc.dk/leje/lejlighed/2450-koebenhavn-sv/etta-camerons-vej-15-4-th/11810238/": "2026-11-08 12:11",
   "https://www.edc.dk/leje/lejlighed/2450-koebenhavn-sv/etta-camerons-vej-15-6-tv/11810239/": "2026-11-08 12:11",
   "https://www.edc.dk/leje/lejlighed/2450-koebenhavn-sv/etta-camerons-vej-27-4-d4/11810391/": "2026-12-10 11:22",
